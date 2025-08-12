@@ -1,0 +1,69 @@
+.adthrive-content {
+position: relative;
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+align-items: center;
+min-height: 400px!important;
+margin: 0px 0px;
+background-color: #FAFAFA;
+padding-bottom:0px;
+}
+.adthrive-content > div {
+flex-basis: unset;
+position: sticky;
+display: block;
+flex-direction: column;
+top: 5px;
+}
+
+/* White Background For Mobile Sticky Video Player */
+.adthrive-collapse-mobile-background {
+background-color: #fff!important;
+}
+.adthrive-top-collapse-close > svg > * {
+stroke: black;
+font-family: sans-serif;
+}
+.adthrive-top-collapse-wrapper-video-title,
+.adthrive-top-collapse-wrapper-bar a a.adthrive-learn-more-link {
+color: black!important;
+}
+/* END White Background For Mobile Sticky Video Player */
+
+body.adthrive-device-desktop .adthrive-collapse-player,
+body.adthrive-device-desktop #adthrive-contextual-container {
+    max-width: 600px;
+}
+
+body.adthrive-device-desktop div[id^="cls-video-container"] {
+    min-height: 250px!important;
+}
+
+/*
+body.adthrive-device-desktop .adthrive-player-position,
+body.adthrive-device-tablet .adthrive-player-position,
+body.adthrive-device-phone .adthrive-player-position:not(.adthrive-collapse-mobile) {
+    margin-top: 15px;
+}*/
+
+body.adthrive-device-desktop #ast-scroll-top {
+    margin-bottom: 70px;
+}
+
+body.adthrive-device-tablet #ast-scroll-top {
+    margin-bottom: 70px;
+}
+
+body.adthrive-device-phone #ast-scroll-top {
+    margin-bottom: 30px;
+}
+
+body.adthrive-device-desktop .adthrive-player-position.adthrive-collapse-float.adthrive-collapse-bottom-right,
+body.adthrive-device-tablet .adthrive-player-position.adthrive-collapse-mobile.adthrive-collapse-bottom-right {
+    right: 65px !important; 
+}
+
+body.adthrive-device-phone #mc_embed_signup {
+    width: auto !important;
+}
